@@ -1,0 +1,8 @@
+{
+  "name": "casper-liquid-staking",
+  "private": true,
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  }
+}
